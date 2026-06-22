@@ -1,3 +1,4 @@
+
 <script setup lang="ts">
 import { nextTick, onMounted, ref, watch } from 'vue'
 import { useCopilotStore } from '../../stores/copilot'
@@ -98,7 +99,7 @@ async function decide(confirmed: boolean) {
 <template>
   <div
     v-if="copilotStore.isOpen"
-    class="fixed bottom-24 right-6 z-50 flex h-[32rem] w-96 flex-col overflow-hidden rounded-xl border border-border bg-white shadow-2xl w-full max-w-[450px]"
+    class="fixed inset-x-4 bottom-24 z-50 flex h-[32rem] flex-col overflow-hidden rounded-xl border border-border bg-white shadow-2xl sm:inset-x-auto sm:right-6 sm:w-full sm:max-w-[500px]"
   >
     <div class="flex items-center justify-between border-b border-border bg-panel px-4 py-3">
       <p class="font-display text-base font-semibold text-ink">Copiloto Sky Alzira</p>

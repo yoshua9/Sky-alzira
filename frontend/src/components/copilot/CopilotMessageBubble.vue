@@ -97,6 +97,11 @@ const renderedHtml = computed(() =>
 }
 .markdown :deep(table) {
   border-collapse: separate;
+  font-size: 0.85em;
+
+  @media screen and (max-device-width: 760px) {
+    font-size: 0.70em;
+  }
 }
 .markdown :deep(th),
 .markdown :deep(td) {
