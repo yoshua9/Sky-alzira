@@ -1,0 +1,266 @@
+{
+  "promotion": {
+    "id": "sky-alzira",
+    "name": "Sky Alzira",
+    "location": {
+      "city": "Alzira",
+      "area": "Tulell",
+      "province": "Valencia",
+      "country": "ES"
+    },
+    "headline": "20 estudios con terraza exclusivos (plantas 4 y 5). Desde 114.000€.",
+    "unitsTotal": 20,
+    "currency": "EUR",
+    "sourceUrl": "https://habitacion.com/promociones/sky-alzira"
+  },
+  "paymentPlan": {
+    "steps": [
+      {
+        "id": "reservation",
+        "name": "Reserva",
+        "when": "Junio 2026 (precomercialización)",
+        "amount": {
+          "type": "fixed",
+          "valueEUR": 6000
+        },
+        "extraFees": "honorarios “h.”",
+        "description": "Pago de 6.000€ para firmar la reserva y asegurar la unidad."
+      },
+      {
+        "id": "cpcv",
+        "name": "Contrato Privado (CPCV)",
+        "when": "Diciembre 2026",
+        "amount": {
+          "type": "percent_of_price",
+          "percent": 10,
+          "minusReservation": true
+        },
+        "description": "Se abona el 10% del precio menos la reserva ya entregada."
+      },
+      {
+        "id": "deferred_payments",
+        "name": "15 pagos aplazados",
+        "when": "Desde Enero 2027",
+        "amount": {
+          "type": "percent_of_price",
+          "percent": 10
+        },
+        "count": 15,
+        "frequency": "monthly",
+        "description": "Pagos mensuales durante 15 meses. 10% del precio repartido."
+      },
+      {
+        "id": "closing",
+        "name": "Escrituración y cierre",
+        "when": "Q2 2029",
+        "amount": {
+          "type": "percent_of_price",
+          "percent": 80
+        },
+        "description": "Entrega de llaves y firma de escritura. Pago del 80% restante."
+      }
+    ]
+  },
+  "units": [
+    {
+      "unitId": "P04.01",
+      "floor": 4,
+      "door": "01",
+      "areaM2": 39.36,
+      "features": ["ascensor", "terraza"],
+      "status": "blocked",
+      "askingPriceEUR": 128100,
+      "includesParking": true
+    },
+    {
+      "unitId": "P04.02",
+      "floor": 4,
+      "door": "02",
+      "areaM2": 36.92,
+      "features": ["ascensor", "terraza"],
+      "status": "blocked",
+      "askingPriceEUR": 120900,
+      "includesParking": true
+    },
+    {
+      "unitId": "P04.03",
+      "floor": 4,
+      "door": "03",
+      "areaM2": 34.37,
+      "features": ["ascensor"],
+      "status": "blocked",
+      "askingPriceEUR": 101400,
+      "includesParking": true
+    },
+    {
+      "unitId": "P04.04",
+      "floor": 4,
+      "door": "04",
+      "areaM2": 35.26,
+      "features": ["ascensor"],
+      "status": "blocked",
+      "askingPriceEUR": 104000,
+      "includesParking": true
+    },
+    {
+      "unitId": "P04.05",
+      "floor": 4,
+      "door": "05",
+      "areaM2": 37.67,
+      "features": ["ascensor", "terraza"],
+      "status": "blocked",
+      "askingPriceEUR": 123100,
+      "includesParking": true
+    },
+    {
+      "unitId": "P04.06",
+      "floor": 4,
+      "door": "06",
+      "areaM2": 48.65,
+      "features": ["ascensor", "terraza"],
+      "status": "blocked",
+      "askingPriceEUR": 162000,
+      "includesParking": true
+    },
+    {
+      "unitId": "P04.10",
+      "floor": 4,
+      "door": "10",
+      "areaM2": 42.74,
+      "features": ["ascensor"],
+      "status": "blocked",
+      "askingPriceEUR": 126100,
+      "includesParking": true
+    },
+    {
+      "unitId": "P04.11",
+      "floor": 4,
+      "door": "11",
+      "areaM2": 47.51,
+      "features": ["ascensor", "terraza"],
+      "status": "blocked",
+      "askingPriceEUR": 156200,
+      "includesParking": true
+    },
+    {
+      "unitId": "P04.12",
+      "floor": 4,
+      "door": "12",
+      "areaM2": 36.95,
+      "features": ["ascensor", "balcon"],
+      "status": "blocked",
+      "askingPriceEUR": 115000,
+      "includesParking": true
+    },
+    {
+      "unitId": "P04.13",
+      "floor": 4,
+      "door": "13",
+      "areaM2": 33.94,
+      "features": ["ascensor", "balcon"],
+      "status": "blocked",
+      "askingPriceEUR": 106100,
+      "includesParking": true
+    },
+    {
+      "unitId": "P05.05",
+      "floor": 5,
+      "door": "05",
+      "areaM2": 37.67,
+      "features": ["ascensor", "terraza"],
+      "status": "blocked",
+      "askingPriceEUR": 125600,
+      "includesParking": true
+    },
+    {
+      "unitId": "P05.06",
+      "floor": 5,
+      "door": "06",
+      "areaM2": 48.65,
+      "features": ["ascensor", "terraza"],
+      "status": "blocked",
+      "askingPriceEUR": 164500,
+      "includesParking": true
+    },
+    {
+      "unitId": "P05.07",
+      "floor": 5,
+      "door": "07",
+      "areaM2": 44.57,
+      "features": ["ascensor", "terraza"],
+      "status": "blocked",
+      "askingPriceEUR": 146000,
+      "includesParking": true
+    },
+    {
+      "unitId": "P05.08",
+      "floor": 5,
+      "door": "08",
+      "areaM2": 47.1,
+      "features": ["ascensor", "terraza"],
+      "status": "blocked",
+      "askingPriceEUR": 157400,
+      "includesParking": true
+    },
+    {
+      "unitId": "P05.09",
+      "floor": 5,
+      "door": "09",
+      "areaM2": 40.6,
+      "features": ["ascensor", "terraza"],
+      "status": "blocked",
+      "askingPriceEUR": 134300,
+      "includesParking": true
+    },
+    {
+      "unitId": "P05.13",
+      "floor": 5,
+      "door": "13",
+      "areaM2": 33.94,
+      "features": ["ascensor", "terraza"],
+      "status": "blocked",
+      "askingPriceEUR": 114600,
+      "includesParking": true
+    },
+    {
+      "unitId": "P05.14",
+      "floor": 5,
+      "door": "14",
+      "areaM2": 33.97,
+      "features": ["ascensor", "balcon"],
+      "status": "blocked",
+      "askingPriceEUR": 108700,
+      "includesParking": true
+    },
+    {
+      "unitId": "P05.15",
+      "floor": 5,
+      "door": "15",
+      "areaM2": 33.94,
+      "features": ["ascensor", "terraza"],
+      "status": "blocked",
+      "askingPriceEUR": 114600,
+      "includesParking": true
+    },
+    {
+      "unitId": "P05.16",
+      "floor": 5,
+      "door": "16",
+      "areaM2": 33.95,
+      "features": ["ascensor", "balcon"],
+      "status": "blocked",
+      "askingPriceEUR": 108700,
+      "includesParking": true
+    },
+    {
+      "unitId": "P05.17",
+      "floor": 5,
+      "door": "17",
+      "areaM2": 36.0,
+      "features": ["ascensor", "balcon"],
+      "status": "blocked",
+      "askingPriceEUR": 114700,
+      "includesParking": true
+    }
+  ]
+}

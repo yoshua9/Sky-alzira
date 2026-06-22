@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+
+@import '@fontsource/lora/400.css';
+@import '@fontsource/lora/500.css';
+@import '@fontsource/lora/600.css';
+@import '@fontsource/lora/700.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+
+/* Sky Alzira visual direction v2 (2026-06-20): replaced the warm
+   stone/sage/terracotta v1 palette after user feedback ("la paleta está fatal") —
+   rebuilt to match a reference screenshot: neutral light-gray catalog UI, a single
+   indigo/blue accent for price + active controls, and warmth confined to the card
+   image placeholder gradient instead of the whole page. */
+@theme {
+  --color-page: #f7f8fa;
+  --color-panel: #eef0f4;
+  --color-ink: #14151a;
+  --color-muted: #6b7280;
+  --color-accent: #2f3da0;
+  --color-border: #e5e7eb;
+  --color-alert: #d6473c;
+
+  --color-status-available-bg: #def2e4;
+  --color-status-available-text: #1f7a4d;
+  --color-status-locked-bg: #fbe7d0;
+  --color-status-locked-text: #b5651d;
+  --color-status-reserved-bg: #e7e9ed;
+  --color-status-reserved-text: #4b5363;
+  --color-status-final-bg: #e3e5f5;
+  --color-status-final-text: #2f3478;
+
+  --font-display: 'Lora', serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+body {
+  @apply bg-page text-ink font-body;
+}

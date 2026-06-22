@@ -1,0 +1,65 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: habitacion
+      POSTGRES_USER: habitacion
+      POSTGRES_PASSWORD: habitacion
+    ports:
+      # Host port 5433, not 5432: avoids clashing with a Postgres already running
+      # on the host (e.g. this project's own local dev setup). Only matters for
+      # connecting via psql from the host — the backend container talks to this
+      # service over the internal Docker network on port 5432 regardless.
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U habitacion"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ./backend
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      APP_NAME: "Sky Alzira"
+      APP_ENV: local
+      APP_KEY: ${APP_KEY}
+      APP_DEBUG: false
+      APP_URL: http://localhost:8000
+      DB_CONNECTION: pgsql
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_DATABASE: habitacion
+      DB_USERNAME: habitacion
+      DB_PASSWORD: habitacion
+      UNIT_LOCK_TTL_MINUTES: ${UNIT_LOCK_TTL_MINUTES:-15}
+      # Read from the host environment, never hardcoded — empty/unset is fine,
+      # the copilot milestone is disabled by default (COPILOT_ENABLED) until one
+      # is provided.
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY}
+      COPILOT_ENABLED: ${COPILOT_ENABLED:-false}
+      # Without this, PHP's built-in server is single-threaded and the
+      # no-double-booking behavior can't actually be demoed with two browser tabs.
+      PHP_CLI_SERVER_WORKERS: 4
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build:
+      context: ./frontend
+    depends_on:
+      - backend
+    environment:
+      # The browser (not the Docker network) calls this URL, so it must be the
+      # host-mapped port, not the internal service name.
+      VITE_API_BASE_URL: http://localhost:8000/api
+    ports:
+      - "5173:5173"
+
+volumes:
+  postgres_data:

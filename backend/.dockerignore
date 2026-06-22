@@ -1,0 +1,10 @@
+vendor
+node_modules
+.env
+.env.testing
+.git
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+storage/framework/testing/*
